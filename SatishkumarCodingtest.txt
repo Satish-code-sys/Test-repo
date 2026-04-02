@@ -1,0 +1,54 @@
+Explain the Model-View-Controller (MVC) pattern in ASP.NET MVC.
+How does it help in separating concerns, and what happens in the request lifecycle when a user submits a form?
+
+Answer-MVC stands for model, view and controller its an 3 tier architectural pattern that divides the application
+in to 3 components namely Model view and controller, In this model is responsible for handling database or data
+using get and set accessors and Controller is responsible for handling the business code with action methods and returns the appropriate action result ex-passing the data from controller to the view.
+View is responsible for rendering the html content to the client using razor engine.
+
+MVC pattern separates the application into 3 components so there will be less chances of code conflicts as it is 
+divided into 3 components and each component is responsible for its individual function.
+
+Cycle- when the request comes from the browser it hits the route table in the route table the appropriate controller-action method will be invoked by creating the instance of the controller, in the action method the 
+logic will be executed to the respective return type and renders it to the view.
+
+
+
+What are the differences between lazy loading, eager loading, and explicit loading in Entity Framework?
+When would you use each, and how can you optimize a slow query?
+
+
+Lazy loading is technique of managing the data to improve the code readability and flexibility of the code
+in lazy loading, the code is executed only on demand without rendering entire data  or object.
+
+In Eager loading the entire data will be loaded and executed all at once. 
+
+Write a simple C# Web API endpoint to get a list of active employees from a SQL Server table Employees where IsActive = 1.
+
+Http://www.Api/Employees/IsActive=1
+
+Use Entity Framework and return the data in JSON format.
+
+
+class DemoConroller{
+
+MyEntites db;
+public DemoController()
+{
+   db=new Myentities(); //Instance of dbcontext
+
+}
+
+[GET]
+public IActionresult GetEmployees()
+{
+   var employeelist=db.Getemoloyees.Tolist();
+
+   return Json(employeelist)
+
+}
+
+}
+
+This code is for new branch
+
