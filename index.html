@@ -11,4 +11,17 @@
 </body>
 </html>
 
+
 <p>changes made in master branch</p>
+
+<p>1. "Modern Standby" (S0) Failure
+Your report shows "Connected Standby". This mode keeps the laptop "semi-awake" to sync emails and updates. If a driver (like your Wi-Fi or Graphics card) fails to respond during this low-power state, the system simply cuts power to protect itself. 
+Microsoft Learn
+Microsoft Learn
+ +1
+
+The Fix: Disable Modern Standby to force the laptop into traditional S3 sleep.
+Open Command Prompt (Admin).
+Type: reg add HKLM\System\CurrentControlSet\Control\Power /v PlatformAoAcOverride /t REG_DWORD /d 0 /f.
+Restart your laptop. 
+</p>
